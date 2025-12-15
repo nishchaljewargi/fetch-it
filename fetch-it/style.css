@@ -1,0 +1,345 @@
+/* --- Global Styles & Colors (from logo) --- */
+:root {
+    --primary-blue-dark: #0a4a6e;
+    --primary-blue-mid: #1f7a8c;
+    --primary-teal: #2ad5c4;
+    --primary-orange: #f7931e;
+    --white: #ffffff;
+    --grey-light: #f4f7f6;
+    --grey-dark: #4a4a4a;
+    --font-family: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var(--font-family);
+    color: var(--grey-dark);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+a {
+    text-decoration: none;
+    color: var(--primary-blue-mid);
+}
+
+/* --- Buttons --- */
+.btn {
+    display: inline-block;
+    padding: 12px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--primary-orange);
+    color: var(--white);
+}
+.btn-primary:hover {
+    background-color: #e0831a;
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    background-color: var(--white);
+    color: var(--primary-blue-mid);
+    border: 2px solid var(--primary-blue-mid);
+}
+.btn-secondary:hover {
+    background-color: var(--primary-blue-mid);
+    color: var(--white);
+    transform: translateY(-2px);
+}
+
+/* --- Navigation Bar --- */
+.navbar {
+    background: var(--white);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar .logo {
+    display: flex;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--primary-blue-dark);
+}
+
+.navbar .logo img {
+    height: 45px;
+    margin-right: 10px;
+}
+
+.navbar .nav-links {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-links li {
+    margin-left: 25px;
+}
+
+.navbar .nav-links a {
+    font-weight: 600;
+    color: var(--primary-blue-dark);
+    transition: color 0.3s ease;
+}
+.navbar .nav-links a:hover {
+    color: var(--primary-orange);
+}
+
+.navbar .nav-btn-primary {
+    background-color: var(--primary-orange);
+    color: var(--white);
+    padding: 8px 20px;
+    border-radius: 50px;
+}
+.navbar .nav-btn-secondary {
+    background-color: transparent;
+    color: var(--primary-blue-mid);
+    border: 2px solid var(--primary-blue-mid);
+    padding: 6px 18px;
+    border-radius: 50px;
+}
+
+/* --- Hero Section --- */
+.hero {
+    background: linear-gradient(to right, var(--primary-blue-dark), var(--primary-blue-mid));
+    color: var(--white);
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    font-weight: 700;
+    margin-bottom: 10px;
+}
+
+.hero .tagline {
+    font-size: 28px;
+    font-weight: 600;
+    color: var(--primary-teal);
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+.hero .sub-headline {
+    font-size: 18px;
+    max-width: 600px;
+    margin: 0 auto 30px;
+    opacity: 0.9;
+}
+
+.hero .hero-actions .btn {
+    margin: 0 10px;
+}
+
+/* --- How It Works Section --- */
+.how-it-works {
+    padding: 80px 0;
+    background: var(--grey-light);
+    text-align: center;
+}
+
+.how-it-works h2 {
+    font-size: 36px;
+    color: var(--primary-blue-dark);
+    margin-bottom: 50px;
+}
+
+.steps-container {
+    display: flex;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+.step {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    flex: 1;
+}
+
+.step span {
+    display: block;
+    font-size: 30px;
+    font-weight: 700;
+    color: var(--primary-orange);
+    background-color: #fff4e8;
+    width: 60px;
+    height: 60px;
+    line-height: 60px;
+    border-radius: 50%;
+    margin: 0 auto 20px;
+}
+
+.step h3 {
+    font-size: 22px;
+    color: var(--primary-blue-dark);
+    margin-bottom: 10px;
+}
+
+/* --- Footer --- */
+.footer {
+    background: var(--primary-blue-dark);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 0;
+}
+
+/* --- Login Page Styles --- */
+.login-page {
+    background-color: var(--grey-light);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.login-container {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 450px;
+    text-align: center;
+}
+
+.login-header .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--primary-blue-dark);
+    margin-bottom: 10px;
+}
+
+.login-header .logo img {
+    height: 50px;
+    margin-right: 10px;
+}
+
+.login-header p {
+    font-size: 16px;
+    color: var(--grey-dark);
+    margin-bottom: 30px;
+}
+
+.form-toggle {
+    display: flex;
+    border: 1px solid #ddd;
+    border-radius: 50px;
+    margin-bottom: 30px;
+}
+
+.form-toggle .toggle-btn {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    border-radius: 50px;
+    color: var(--grey-dark);
+    transition: all 0.3s ease;
+}
+
+.form-toggle .toggle-btn.active {
+    background-color: var(--primary-blue-mid);
+    color: var(--white);
+}
+
+.auth-form .form-group {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.auth-form label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.auth-form input[type="text"],
+.auth-form input[type="email"],
+.auth-form input[type="password"] {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.btn-full {
+    width: 100%;
+    padding: 15px;
+    font-size: 18px;
+}
+
+.forgot-password {
+    display: block;
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+/* --- Role Selector (Buyer/Seller) --- */
+.role-selector label {
+    margin-bottom: 10px;
+}
+
+.role-options {
+    display: flex;
+    gap: 10px;
+}
+
+.role-options input[type="radio"] {
+    display: none; /* Hide the actual radio button */
+}
+
+.role-options .role-btn {
+    flex: 1;
+    padding: 12px;
+    border: 2px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Style for when the radio is checked */
+.role-options input[type="radio"]:checked + .role-btn {
+    border-color: var(--primary-orange);
+    background-color: #fff4e8;
+    color: var(--primary-orange);
+}
